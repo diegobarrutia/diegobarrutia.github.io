@@ -1,0 +1,179 @@
+
+/* =================================
+   Global design
+   ================================= */
+
+:root {
+    --background: #faf9f7;
+    --text: #55534f;
+    --muted: #817d76;
+    --link: #55534f;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Helvetica Neue", Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.9;
+
+    max-width: 680px;
+    margin: 0;
+    margin-left: 10%;
+    padding: 64px 24px 80px 0;
+}
+
+/* =================================
+   Navigation
+   ================================= */
+
+nav {
+    display: flex;
+    gap: 22px;
+    margin-bottom: 76px;
+}
+
+nav a {
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--text);
+}
+
+/* =================================
+   Typography
+   ================================= */
+
+h1 {
+    font-size: 19px;
+    font-weight: 500;
+    margin: 0 0 64px;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--muted);
+    margin: 0 0 22px;
+}
+
+p {
+    margin: 0 0 20px;
+}
+
+section {
+    margin-bottom: 48px;
+}
+
+a {
+    color: var(--link);
+    text-decoration-thickness: 1px;
+    text-decoration-color: #b5b1aa;
+    text-underline-offset: 4px;
+}
+
+a:hover {
+    text-decoration-color: var(--text);
+}
+
+/* =================================
+   Homepage artwork
+   ================================= */
+
+.profile-art {
+    display: block;
+    width: 128px;
+    height: 128px;
+    object-fit: cover;
+    margin-bottom: 44px;
+}
+
+/* =================================
+   Projects
+   ================================= */
+
+.project {
+    margin-bottom: 64px;
+}
+
+.project img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 14px;
+}
+
+.project-title {
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.project-description {
+    color: var(--muted);
+}
+
+/* =================================
+   Writing
+   ================================= */
+
+.writing-entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.writing-date {
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+/* =================================
+   Footer
+   ================================= */
+
+footer {
+    color: var(--muted);
+    font-size: 15px;
+    margin-top: 72px;
+}
+
+/* =================================
+   Mobile responsiveness
+   ================================= */
+
+@media (max-width: 600px) {
+    body {
+        margin: 0;
+        padding: 36px 24px 60px;
+        font-size: 16px;
+    }
+
+    nav {
+        margin-bottom: 56px;
+    }
+
+    h1 {
+        margin-bottom: 44px;
+    }
+
+    section {
+        margin-bottom: 36px;
+    }
+
+    .writing-entry {
+        gap: 16px;
+    }
+}
